@@ -135,10 +135,6 @@
            else
              "sudo nixos-rebuild switch --flake /etc/nixos/#${configName}";
 
-      hmd = "cd ~/.config/home-manager";
-      hm  = "code ~/.config/home-manager; and exit";
-      hmss = "save && hms";
-
       nv = "nix run ~/Dropbox/Repos/neovim";
     };
     plugins = [

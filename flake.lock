@@ -116,7 +116,7 @@
       },
       "locked": {
         "lastModified": 1779290632,
-        "narHash": "sha256-1tOBvWLe3otQuN4iv9O/YO+9N+t4wlu8LZN16izDsYQ=",
+        "narHash": "sha256-kFd3cmXNFmAcBlaikJPyBRDBrYSUV4n2d0DZz1/jIbM=",
         "path": "/home/andrea/iwi-consolas",
         "type": "path"
       },
@@ -135,7 +135,7 @@
       },
       "locked": {
         "lastModified": 1732111478,
-        "narHash": "sha256-DsmZDcIm9OecRrjpb/gEtueVot5DEPdEdP5csfbr4NA=",
+        "narHash": "sha256-kFd3cmXNFmAcBlaikJPyBRDBrYSUV4n2d0DZz1/jIbM=",
         "owner": "iwilare",
         "repo": "iwi-dejavu",
         "rev": "09bb8ba7429fd658a2c7243081c6bf279bede9b5",

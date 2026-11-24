@@ -186,7 +186,8 @@
 
       { "command" = "expandLineSelection";                       "key" = "ctrl+m";                                           }
       { "command" = "editor.action.smartSelect.expand";          "key" = "ctrl+r";                                           }
-      { "command" = "editor.action.smartSelect.shrink";          "key" = "ctrl+shift+r";      "when" = "editorHasSelection"; }
+      # { "command" = "editor.action.smartSelect.shrink";          "key" = "ctrl+shift+r";      "when" = "editorHasSelection"; }
+      { "command" = "workbench.action.files.revert";             "key" = "ctrl+shift+r"; }
       { "command" = "editor.action.moveLinesUpAction";           "key" = "ctrl+alt+i";        "when" = "editorHasSelection"; }
       { "command" = "editor.action.moveLinesDownAction";         "key" = "ctrl+alt+k";        "when" = "editorHasSelection"; }
       { "command" = "cancelSelection";                           "key" = "ctrl+w";            "when" = "editorHasSelection"; }
