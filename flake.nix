@@ -27,10 +27,6 @@
       url = "github:dawsers/fuse-archive.yazi";
       flake = false;
     };
-    material-fox-updated = {
-      url = "https://github.com/edelvarden/material-fox-updated/releases/download/v2.0.0/chrome.zip";
-      flake = false;
-    };
     musnix  = { url = "github:musnix/musnix"; };
   };
 
@@ -39,7 +35,6 @@
       home-modules = [
         ./home/home.nix
         ./home/vscode-settings.nix
-        ./home/firefox.nix
       ];
       nixos-home-modules = [
         ./nixos/home.nix

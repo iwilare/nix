@@ -167,19 +167,6 @@
         "type": "github"
       }
     },
-    "material-fox-updated": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1756493702,
-        "narHash": "sha256-0o1kCjX5Z1bO78/6Qx94WdXv93YLsATeritw5gcQ2jo=",
-        "type": "tarball",
-        "url": "https://github.com/edelvarden/material-fox-updated/releases/download/v2.0.0/chrome.zip"
-      },
-      "original": {
-        "type": "tarball",
-        "url": "https://github.com/edelvarden/material-fox-updated/releases/download/v2.0.0/chrome.zip"
-      }
-    },
     "musnix": {
       "inputs": {
         "nixpkgs": "nixpkgs"
@@ -256,7 +243,6 @@
         "home-manager": "home-manager",
         "iwi-consolas": "iwi-consolas",
         "iwi-dejavu": "iwi-dejavu",
-        "material-fox-updated": "material-fox-updated",
         "musnix": "musnix",
         "nix-vscode-extensions": "nix-vscode-extensions",
         "nixpkgs": "nixpkgs_2",
