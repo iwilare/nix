@@ -1,6 +1,6 @@
-{ pkgs, lib, inputs, ... }:
+{ pkgs, lib, inputs, system, ... }:
 let username = "andrea";
-    isDarwin = pkgs.stdenv.isDarwin; in
+    isDarwin = pkgs.stdenv.hostPlatform.isDarwin; in
 {
   home.username = username;
   nix.package = pkgs.nix;
@@ -10,6 +10,8 @@ let username = "andrea";
   programs.home-manager.enable = true;
   services.ssh-agent.enable = !isDarwin;
   targets.genericLinux.enable = !isDarwin;
+  # On NixOS the font comes from the system config; here HM links it into ~/Library/Fonts
+  home.packages = lib.optionals isDarwin [ inputs.iwi-dejavu.packages.${system}.default ];
 
   programs.vscode.enable = true;
   programs.vscode.profiles.default.extensions = [];
@@ -34,7 +36,7 @@ let username = "andrea";
       ${if !isDarwin then "source /home/andrea/.nix-profile/etc/profile.d/**.fish" else ""}
     '';
   };
-  home.activation.sync-vscode = lib.hm.dag.entryAfter [ "writeBoundary" "installPackages" "git" ] ''
+  home.activation.sync-vscode = lib.mkIf (!isDarwin) (lib.hm.dag.entryAfter [ "writeBoundary" "installPackages" "git" ] ''
 
     WINDOWS_VSCODE_SETTINGS=/mnt/c/Users/Andrea/AppData/Roaming/Code/User/settings.json
     WINDOWS_VSCODE_KEYBINDINGS=/mnt/c/Users/Andrea/AppData/Roaming/Code/User/keybindings.json
@@ -73,5 +75,5 @@ let username = "andrea";
     #   dest=$WINDOWS_VSCODE_EXTENSIONS/$(basename "$ext")
     #   [ -e "$dest" ] || ${pkgs.rsync}/bin/rsync -aLv "$ext" "$dest"
     # done
-  '';
+  '');
 }

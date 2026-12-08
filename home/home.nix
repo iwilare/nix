@@ -105,7 +105,7 @@
     };
     shellAliases = {
       w  = "ack -il";
-      e  = "explorer.exe .";
+      e  = if pkgs.stdenv.hostPlatform.isDarwin then "open ." else "explorer.exe .";
       l  = "eza --git --icons --time-style=long-iso --long --no-user --no-permissions -s=type";
       la = "eza --git --icons --time-style=long-iso --long -s=type --all";
       t  = "eza --icons --tree -s=type --all";

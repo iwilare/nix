@@ -29,6 +29,6 @@
   };
   home.file.material-fox = {
     source = inputs.material-fox-updated;
-    target = ".mozilla/firefox/default/chrome/material-firefox-updated";
+    target = (if pkgs.stdenv.hostPlatform.isDarwin then "Library/Application Support/Firefox/Profiles" else ".mozilla/firefox") + "/default/chrome/material-firefox-updated";
   };
 }

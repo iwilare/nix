@@ -16,7 +16,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     iwi-consolas = {
-      url = "/home/andrea/iwi-consolas";
+      url = "git+ssh://git@github.com/iwilare/iwi-consolas"; # same on Linux/macOS
       inputs.nixpkgs.follows = "nixpkgs";
     };
     yazi-plugins = {
@@ -90,7 +90,12 @@
         configName = "andrea";
       };
       homeConfigurations."andrea-macos" = mkHomeConfig {
-        system = "x86_64-darwin";
+        system = "aarch64-darwin";
+        configName = "andrea-macos";
+      };
+      # Picked automatically by `home-manager switch` on the Mac (user@hostname)
+      homeConfigurations."andrea@iwilare" = mkHomeConfig {
+        system = "aarch64-darwin";
         configName = "andrea-macos";
       };
     };

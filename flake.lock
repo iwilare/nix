@@ -115,14 +115,17 @@
         ]
       },
       "locked": {
-        "lastModified": 1779290632,
-        "narHash": "sha256-kFd3cmXNFmAcBlaikJPyBRDBrYSUV4n2d0DZz1/jIbM=",
-        "path": "/home/andrea/iwi-consolas",
-        "type": "path"
+        "lastModified": 1732119695,
+        "narHash": "sha256-Aj5GLTkeLhwbHFC5D5/TxJi0mOuUTrKnr7dyISQksSc=",
+        "ref": "refs/heads/main",
+        "rev": "bfd5158ec52d9d24e6c4d3c06a10d6c157bd7852",
+        "revCount": 3,
+        "type": "git",
+        "url": "ssh://git@github.com/iwilare/iwi-consolas"
       },
       "original": {
-        "path": "/home/andrea/iwi-consolas",
-        "type": "path"
+        "type": "git",
+        "url": "ssh://git@github.com/iwilare/iwi-consolas"
       }
     },
     "iwi-dejavu": {
@@ -135,7 +138,7 @@
       },
       "locked": {
         "lastModified": 1732111478,
-        "narHash": "sha256-kFd3cmXNFmAcBlaikJPyBRDBrYSUV4n2d0DZz1/jIbM=",
+        "narHash": "sha256-DsmZDcIm9OecRrjpb/gEtueVot5DEPdEdP5csfbr4NA=",
         "owner": "iwilare",
         "repo": "iwi-dejavu",
         "rev": "09bb8ba7429fd658a2c7243081c6bf279bede9b5",
